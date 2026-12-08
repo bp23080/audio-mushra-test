@@ -1,0 +1,192 @@
+testname: XAB MUSHRA 音質比較実験
+testId: xab_mushra_test
+bufferSize: 1024
+stopOnErrors: true
+showButtonPreviousPage: true
+remoteService: save_results
+pages:
+- type: generic
+  id: welcome
+  name: 実験の説明
+  content: <p>原音を聴いた後、各音声を聴き比べて評価してください。<br><strong>良かった方を100、悪かった方を0にしてください。</strong><br><strong>違いがわからない・どちらとも言えない場合は、両方とも0にしてください。</strong><br>設問は全部で11問です。<br>イヤホンを使用して静かな部屋で実施してください。</p>
+- type: mushra
+  id: question_0
+  name: 設問 1
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/0.0.wav
+  stimuli:
+    音声A: configs/resources/audio/0.A.wav
+    音声B: configs/resources/audio/0.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_1
+  name: 設問 2
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/1.0.wav
+  stimuli:
+    音声A: configs/resources/audio/1.A.wav
+    音声B: configs/resources/audio/1.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_2
+  name: 設問 3
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/2.0.wav
+  stimuli:
+    音声A: configs/resources/audio/2.A.wav
+    音声B: configs/resources/audio/2.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_3
+  name: 設問 4
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/3.0.wav
+  stimuli:
+    音声A: configs/resources/audio/3.A.wav
+    音声B: configs/resources/audio/3.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_4
+  name: 設問 5
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/4.0.wav
+  stimuli:
+    音声A: configs/resources/audio/4.A.wav
+    音声B: configs/resources/audio/4.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_5
+  name: 設問 6
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/5.0.wav
+  stimuli:
+    音声A: configs/resources/audio/5.A.wav
+    音声B: configs/resources/audio/5.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_6
+  name: 設問 7
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/6.0.wav
+  stimuli:
+    音声A: configs/resources/audio/6.A.wav
+    音声B: configs/resources/audio/6.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_7
+  name: 設問 8
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/7.0.wav
+  stimuli:
+    音声A: configs/resources/audio/7.A.wav
+    音声B: configs/resources/audio/7.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_8
+  name: 設問 9
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/8.0.wav
+  stimuli:
+    音声A: configs/resources/audio/8.A.wav
+    音声B: configs/resources/audio/8.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_9
+  name: 設問 10
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/9.0.wav
+  stimuli:
+    音声A: configs/resources/audio/9.A.wav
+    音声B: configs/resources/audio/9.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: mushra
+  id: question_10
+  name: 設問 11
+  content: <p>原音（Reference）と比較しながら、音声Aと音声Bを聴いて評価してください。</p>
+  reference: configs/resources/audio/10.0.wav
+  stimuli:
+    音声A: configs/resources/audio/10.A.wav
+    音声B: configs/resources/audio/10.B.wav
+  randomize: false
+  showConditionNames: true
+  showWaveform: false
+  enableLooping: true
+  switchBack: true
+  strict: false
+  createAnchor35: false
+  createAnchor70: false
+- type: finish
+  name: 実験終了
+  content: <p>すべての設問が終了しました。ご協力ありがとうございました。</p><p>「結果を送信」して実験を終了してください。</p>
+  showResults: false
+  writeResults: true
